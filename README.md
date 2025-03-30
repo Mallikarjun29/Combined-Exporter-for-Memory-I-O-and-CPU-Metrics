@@ -7,6 +7,7 @@ This Python script (`combined_exporter.py`) is a custom Prometheus exporter that
 ```
 .
 ├── README.md
+├── Report.pdf
 ├── combined_exporter.log
 └── combined_exporter.py
 ```
