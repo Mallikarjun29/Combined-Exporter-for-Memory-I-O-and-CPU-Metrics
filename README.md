@@ -4,11 +4,12 @@
 
 This Python script (`combined_exporter.py`) is a custom Prometheus exporter that exposes system memory, I/O, and CPU metrics. It collects data from `/proc/meminfo` and the `iostat` command and serves it at the `/metrics` endpoint on port `18000`.
 ## File structure 
+```
 .
 ├── README.md
 ├── combined_exporter.log
 └── combined_exporter.py
-
+```
 ## Features
 
 - **Memory Metrics**: Extracted from `/proc/meminfo` and reported in bytes (except for hugepages metrics).
