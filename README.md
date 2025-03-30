@@ -1,4 +1,4 @@
-# Assignmnet 6 DA24S009
+# Assignment 6 DA24S009
 
 # Combined Exporter for Memory, I/O, and CPU Metrics
 
