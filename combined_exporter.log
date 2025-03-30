@@ -1722,3 +1722,900 @@
 2025-03-30 05:49:53,737 - INFO - Successfully parsed /proc/meminfo
 2025-03-30 05:49:53,740 - INFO - Successfully parsed iostat output
 2025-03-30 05:49:53,740 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:49:55,737 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:49:55,739 - INFO - Successfully parsed iostat output
+2025-03-30 05:49:55,739 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:49:59,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:49:59,066 - INFO - Successfully parsed iostat output
+2025-03-30 05:49:59,066 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:01,060 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:01,062 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:01,062 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:03,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:03,065 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:03,065 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:05,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:05,065 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:05,065 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:07,061 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:07,062 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:07,063 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:09,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:09,065 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:09,065 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:11,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:11,064 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:11,064 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:13,061 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:13,064 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:13,064 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:15,061 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:15,064 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:15,064 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:17,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:17,065 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:17,065 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:19,061 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:19,062 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:19,062 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:21,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:21,064 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:21,065 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:23,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:23,066 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:23,066 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:25,063 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:25,065 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:25,065 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:27,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:27,065 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:27,065 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:30,381 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:30,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:30,385 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:32,380 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:32,381 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:32,381 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:34,381 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:34,385 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:34,385 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:36,381 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:36,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:36,384 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:38,380 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:38,381 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:38,381 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:40,381 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:40,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:40,384 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:42,380 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:42,382 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:42,382 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:44,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:44,385 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:44,385 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:46,381 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:46,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:46,385 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:48,381 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:48,385 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:48,385 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:50,381 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:50,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:50,384 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:52,380 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:52,382 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:52,382 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:54,381 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:54,383 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:54,383 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:56,380 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:56,382 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:56,382 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:50:58,380 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:50:58,382 - INFO - Successfully parsed iostat output
+2025-03-30 05:50:58,382 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:01,748 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:01,751 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:01,752 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:03,748 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:03,752 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:03,753 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:05,748 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:05,751 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:05,751 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:07,747 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:07,748 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:07,748 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:09,747 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:09,750 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:09,750 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:11,748 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:11,749 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:11,750 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:13,748 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:13,752 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:13,752 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:15,747 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:15,749 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:15,749 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:17,747 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:17,748 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:17,749 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:19,746 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:19,748 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:19,748 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:21,748 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:21,751 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:21,751 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:23,748 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:23,750 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:23,750 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:25,746 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:25,748 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:25,748 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:27,746 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:27,748 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:27,749 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:29,748 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:29,752 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:29,752 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:33,052 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:33,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:33,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:35,052 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:35,054 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:35,054 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:37,051 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:37,054 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:37,054 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:39,051 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:39,054 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:39,054 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:41,050 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:41,052 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:41,052 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:43,050 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:43,051 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:43,051 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:45,050 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:45,053 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:45,053 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:47,051 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:47,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:47,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:49,051 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:49,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:49,056 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:51,052 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:51,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:51,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:53,051 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:53,053 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:53,053 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:55,051 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:55,056 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:55,056 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:57,051 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:57,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:57,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:51:59,050 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:51:59,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:51:59,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:01,051 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:01,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:01,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:04,384 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:04,387 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:04,387 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:06,383 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:06,387 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:06,391 - INFO - Metrics generated in 0.01 seconds
+2025-03-30 05:52:08,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:08,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:08,384 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:10,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:10,383 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:10,383 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:12,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:12,383 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:12,383 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:14,383 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:14,385 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:14,385 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:16,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:16,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:16,384 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:18,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:18,383 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:18,383 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:20,381 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:20,383 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:20,383 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:22,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:22,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:22,384 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:24,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:24,386 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:24,386 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:26,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:26,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:26,384 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:28,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:28,383 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:28,383 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:30,383 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:30,386 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:30,386 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:32,382 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:32,384 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:32,384 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:35,703 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:35,707 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:35,707 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:37,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:37,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:37,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:39,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:39,704 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:39,704 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:41,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:41,705 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:41,706 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:43,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:43,705 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:43,705 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:45,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:45,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:45,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:47,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:47,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:47,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:49,703 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:49,705 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:49,706 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:51,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:51,704 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:51,705 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:53,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:53,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:53,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:55,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:55,705 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:55,705 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:57,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:57,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:57,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:52:59,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:52:59,705 - INFO - Successfully parsed iostat output
+2025-03-30 05:52:59,705 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:01,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:01,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:01,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:03,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:03,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:03,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:07,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:07,056 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:07,056 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:09,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:09,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:09,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:11,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:11,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:11,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:13,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:13,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:13,056 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:15,055 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:15,057 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:15,057 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:17,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:17,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:17,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:19,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:19,056 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:19,056 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:21,053 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:21,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:21,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:23,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:23,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:23,056 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:25,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:25,057 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:25,057 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:27,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:27,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:27,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:29,055 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:29,059 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:29,059 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:31,055 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:31,058 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:31,058 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:33,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:33,055 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:33,055 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:35,054 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:35,056 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:35,056 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:38,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:38,377 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:38,377 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:40,377 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:40,378 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:40,379 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:42,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:42,378 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:42,378 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:44,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:44,378 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:44,378 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:46,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:46,378 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:46,378 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:48,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:48,378 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:48,378 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:50,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:50,377 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:50,378 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:52,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:52,377 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:52,377 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:54,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:54,378 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:54,378 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:56,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:56,378 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:56,378 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:53:58,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:53:58,378 - INFO - Successfully parsed iostat output
+2025-03-30 05:53:58,378 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:00,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:00,379 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:00,379 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:02,377 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:02,380 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:02,381 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:04,377 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:04,382 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:04,382 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:06,376 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:06,379 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:06,379 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:09,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:09,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:09,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:11,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:11,705 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:11,705 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:13,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:13,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:13,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:15,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:15,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:15,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:17,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:17,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:17,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:19,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:19,704 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:19,704 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:21,700 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:21,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:21,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:23,700 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:23,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:23,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:25,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:25,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:25,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:27,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:27,703 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:27,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:29,700 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:29,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:29,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:31,700 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:31,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:31,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:33,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:33,704 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:33,704 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:35,700 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:35,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:35,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:37,700 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:37,701 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:37,701 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:41,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:41,036 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:41,036 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:43,034 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:43,036 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:43,037 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:45,034 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:45,038 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:45,038 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:47,034 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:47,037 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:47,037 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:49,034 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:49,038 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:49,038 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:51,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:51,035 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:51,035 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:53,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:53,035 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:53,035 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:55,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:55,037 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:55,037 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:57,032 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:57,034 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:57,034 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:54:59,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:54:59,035 - INFO - Successfully parsed iostat output
+2025-03-30 05:54:59,036 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:01,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:01,035 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:01,035 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:03,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:03,034 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:03,034 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:05,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:05,034 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:05,034 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:07,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:07,034 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:07,034 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:09,033 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:09,035 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:09,035 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:12,392 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:12,394 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:12,394 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:14,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:14,394 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:14,394 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:16,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:16,394 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:16,394 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:18,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:18,394 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:18,394 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:20,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:20,395 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:20,396 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:22,392 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:22,394 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:22,394 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:24,392 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:24,394 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:24,394 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:26,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:26,394 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:26,394 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:28,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:28,395 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:28,396 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:30,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:30,396 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:30,396 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:32,395 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:32,397 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:32,398 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:34,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:34,396 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:34,396 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:36,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:36,395 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:36,396 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:38,394 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:38,401 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:38,401 - INFO - Metrics generated in 0.01 seconds
+2025-03-30 05:55:40,393 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:40,394 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:40,394 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:43,713 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:43,715 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:43,715 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:45,714 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:45,717 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:45,717 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:47,712 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:47,713 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:47,713 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:49,712 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:49,714 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:49,714 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:51,713 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:51,714 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:51,714 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:53,713 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:53,714 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:53,714 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:55,712 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:55,714 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:55,714 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:57,713 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:57,714 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:57,714 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:55:59,714 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:55:59,717 - INFO - Successfully parsed iostat output
+2025-03-30 05:55:59,717 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:01,712 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:01,714 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:01,714 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:03,713 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:03,714 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:03,715 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:05,715 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:05,718 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:05,719 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:07,714 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:07,718 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:07,718 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:09,712 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:09,714 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:09,714 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:11,714 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:11,717 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:11,717 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:15,027 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:15,029 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:15,029 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:17,026 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:17,030 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:17,030 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:19,026 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:19,030 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:19,030 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:21,026 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:21,027 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:21,027 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:23,025 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:23,026 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:23,026 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:25,025 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:25,026 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:25,026 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:27,025 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:27,026 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:27,026 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:29,025 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:29,026 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:29,026 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:31,025 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:31,027 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:31,028 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:33,025 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:33,026 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:33,026 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:35,026 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:35,029 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:35,029 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:37,027 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:37,029 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:37,029 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:39,025 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:39,026 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:39,027 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:41,026 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:41,029 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:41,029 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:43,025 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:43,029 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:43,030 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:46,358 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:46,361 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:46,361 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:48,359 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:48,361 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:48,361 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:50,358 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:50,361 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:50,361 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:52,359 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:52,360 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:52,360 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:54,358 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:54,359 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:54,359 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:56,358 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:56,359 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:56,359 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:56:58,358 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:56:58,360 - INFO - Successfully parsed iostat output
+2025-03-30 05:56:58,360 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:00,358 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:00,359 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:00,359 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:02,359 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:02,360 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:02,361 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:04,360 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:04,364 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:04,364 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:06,359 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:06,361 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:06,361 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:08,359 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:08,362 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:08,362 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:10,358 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:10,359 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:10,359 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:12,359 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:12,361 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:12,361 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:14,358 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:14,360 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:14,360 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:17,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:17,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:17,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:19,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:19,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:19,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:21,703 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:21,705 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:21,706 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:23,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:23,704 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:23,704 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:25,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:25,704 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:25,704 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:27,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:27,705 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:27,705 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:29,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:29,706 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:29,707 - INFO - Metrics generated in 0.01 seconds
+2025-03-30 05:57:31,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:31,704 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:31,705 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:33,700 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:33,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:33,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:35,702 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:35,704 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:35,704 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:37,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:37,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:37,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:39,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:39,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:39,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:41,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:41,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:41,702 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:43,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:43,702 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:43,703 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:45,701 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:45,704 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:45,704 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:49,056 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:49,058 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:49,058 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:51,056 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:51,059 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:51,059 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:53,056 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:53,057 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:53,057 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:55,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:55,061 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:55,061 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:57:57,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:57,068 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:57,069 - INFO - Metrics generated in 0.01 seconds
+2025-03-30 05:57:59,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:57:59,060 - INFO - Successfully parsed iostat output
+2025-03-30 05:57:59,060 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:01,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:01,060 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:01,061 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:03,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:03,060 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:03,060 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:05,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:05,060 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:05,060 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:07,058 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:07,061 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:07,061 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:09,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:09,060 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:09,060 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:11,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:11,059 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:11,059 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:13,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:13,058 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:13,058 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:15,057 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:15,061 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:15,061 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:17,056 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:17,058 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:17,058 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:20,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:20,387 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:20,388 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:22,384 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:22,386 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:22,386 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:24,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:24,389 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:24,389 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:26,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:26,388 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:26,388 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:28,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:28,389 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:28,389 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:30,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:30,388 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:30,388 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:32,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:32,389 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:32,389 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:34,384 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:34,387 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:34,387 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:36,384 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:36,386 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:36,386 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:38,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:38,389 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:38,389 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:40,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:40,388 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:40,388 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:42,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:42,388 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:42,388 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:44,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:44,389 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:44,389 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:46,385 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:46,386 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:46,386 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:48,386 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:48,389 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:48,389 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:51,720 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:51,721 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:51,721 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:53,721 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:53,723 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:53,723 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:55,720 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:55,721 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:55,721 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:57,721 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:57,724 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:57,724 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:58:59,719 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:58:59,721 - INFO - Successfully parsed iostat output
+2025-03-30 05:58:59,721 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:01,720 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:01,721 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:01,722 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:03,720 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:03,722 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:03,723 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:05,720 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:05,723 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:05,723 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:07,720 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:07,721 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:07,721 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:09,719 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:09,721 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:09,721 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:11,719 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:11,720 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:11,721 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:13,720 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:13,722 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:13,722 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:15,719 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:15,721 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:15,721 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:17,721 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:17,724 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:17,724 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:19,720 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:19,721 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:19,722 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:23,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:23,065 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:23,065 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:25,063 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:25,066 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:25,066 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:27,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:27,063 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:27,063 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:29,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:29,064 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:29,064 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:31,061 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:31,063 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:31,063 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:33,063 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:33,065 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:33,065 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:35,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:35,063 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:35,063 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:37,061 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:37,062 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:37,063 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:39,061 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:39,063 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:39,063 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:41,061 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:41,063 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:41,063 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:43,063 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:43,064 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:43,064 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:45,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:45,064 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:45,064 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:47,061 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:47,063 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:47,063 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:49,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:49,064 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:49,064 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:51,062 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:51,063 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:51,064 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:54,429 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:54,431 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:54,431 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:56,429 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:56,430 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:56,430 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 05:59:58,429 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 05:59:58,430 - INFO - Successfully parsed iostat output
+2025-03-30 05:59:58,430 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:00,430 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:00,431 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:00,431 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:02,429 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:02,430 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:02,430 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:04,430 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:04,432 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:04,432 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:06,430 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:06,433 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:06,433 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:08,429 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:08,431 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:08,431 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:10,430 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:10,432 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:10,433 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:12,430 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:12,431 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:12,432 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:14,429 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:14,431 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:14,431 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:16,429 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:16,430 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:16,430 - INFO - Metrics generated in 0.00 seconds
+2025-03-30 06:00:18,430 - INFO - Successfully parsed /proc/meminfo
+2025-03-30 06:00:18,432 - INFO - Successfully parsed iostat output
+2025-03-30 06:00:18,432 - INFO - Metrics generated in 0.00 seconds
